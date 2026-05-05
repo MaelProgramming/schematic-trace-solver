@@ -26,8 +26,8 @@ const createInputProblem = (): InputProblem => ({
   availableNetLabelOrientations: {},
   maxMspPairDistance: 10,
   schematicSections: [
-    { refernceName: "section-a", members: ["U1"] },
-    { refernceName: "section-b", members: ["U2"] },
+    { name: "section-a", members: ["U1"] },
+    { name: "section-b", members: ["U2"] },
   ],
 })
 

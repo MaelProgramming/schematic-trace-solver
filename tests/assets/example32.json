@@ -136,9 +136,9 @@
   },
   "maxMspPairDistance": 2.4,
   "schematicSections": [
-    { "refernceName": "power", "members": ["B1", "SW1", "C3"] },
-    { "refernceName": "timer", "members": ["U1", "C2"] },
-    { "refernceName": "timing-network", "members": ["R1", "R2", "C1"] },
-    { "refernceName": "output", "members": ["R3", "D1"] }
+    { "name": "power", "members": ["B1", "SW1", "C3"] },
+    { "name": "timer", "members": ["U1", "C2"] },
+    { "name": "timing-network", "members": ["R1", "R2", "C1"] },
+    { "name": "output", "members": ["R3", "D1"] }
   ]
 }

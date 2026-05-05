@@ -25,7 +25,7 @@ export const arePinsInDifferentSchematicSections = (
   for (const section of sections) {
     for (const member of section.members) {
       if (!sectionByComponentName.has(member)) {
-        sectionByComponentName.set(member, section.refernceName)
+        sectionByComponentName.set(member, section.name)
       }
     }
   }

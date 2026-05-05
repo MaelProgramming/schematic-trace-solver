@@ -32,7 +32,7 @@ export interface InputNetConnection {
 
 type ComponentName = string
 export interface SchematicSection {
-  refernceName: string
+  name: string
   members: Array<ComponentName>
 }
 
