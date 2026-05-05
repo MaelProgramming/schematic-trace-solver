@@ -30,6 +30,12 @@ export interface InputNetConnection {
   netLabelWidth?: number
 }
 
+type ComponentName = string
+export interface SchematicSection {
+  refernceName: string
+  members: Array<ComponentName>
+}
+
 export interface InputProblem {
   chips: Array<InputChip>
   directConnections: Array<InputDirectConnection>
@@ -37,6 +43,7 @@ export interface InputProblem {
 
   availableNetLabelOrientations: Record<NetId, FacingDirection[]>
   maxMspPairDistance?: number
+  schematicSections?: Array<SchematicSection>
 
   _chipObstacleSpatialIndex?: ChipObstacleSpatialIndex
 }
